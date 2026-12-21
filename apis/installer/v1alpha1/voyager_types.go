@@ -86,7 +86,9 @@ type VoyagerSpec struct {
 	Apiserver    WebHookSpec `json:"apiserver"`
 	Templates    Templates   `json:"templates"`
 	License      string      `json:"license"`
-	RegistryFQDN string      `json:"registryFQDN"`
+	// +optional
+	LicenseRoles LicenseRolesSpec `json:"licenseRoles"`
+	RegistryFQDN string           `json:"registryFQDN"`
 	// +optional
 	Distro shared.DistroSpec `json:"distro"`
 }
@@ -103,6 +105,10 @@ type ImageRef struct {
 type CleanerRef struct {
 	ImageRef `json:",inline"`
 	Skip     bool `json:"skip"`
+}
+
+type LicenseRolesSpec struct {
+	Create bool `json:"create"`
 }
 
 type ContianerRef struct {
