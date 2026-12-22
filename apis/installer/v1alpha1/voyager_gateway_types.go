@@ -88,11 +88,11 @@ type PodDisruptionBudgetSpec struct {
 
 type DeploymentSpec struct {
 	// +optional
-	Annotations  map[string]string       `json:"annotations,omitempty"`
+	Annotations  map[string]string       `json:"annotations"`
 	EnvoyGateway *EnvoyGatewayDeployment `json:"envoyGateway,omitempty"`
 	Ports        []Port                  `json:"ports,omitempty"`
 	// +optional
-	PriorityClassName *string          `json:"priorityClassName,omitempty"`
+	PriorityClassName *string          `json:"priorityClassName"`
 	Replicas          *int             `json:"replicas,omitempty"`
 	Pod               *PodTemplateSpec `json:"pod,omitempty"`
 }
@@ -131,17 +131,17 @@ type Port struct {
 
 type PodTemplateSpec struct {
 	// +optional
-	Affinity *core.Affinity `json:"affinity,omitempty"`
+	Affinity *core.Affinity `json:"affinity"`
 	// +optional
-	Annotations map[string]string `json:"annotations,omitempty"`
+	Annotations map[string]string `json:"annotations"`
 	// +optional
-	Labels map[string]string `json:"labels,omitempty"`
+	Labels map[string]string `json:"labels"`
 	// +optional
-	TopologySpreadConstraints []core.TopologySpreadConstraint `json:"topologySpreadConstraints,omitempty"`
+	TopologySpreadConstraints []core.TopologySpreadConstraint `json:"topologySpreadConstraints"`
 	// +optional
-	Tolerations []core.Toleration `json:"tolerations,omitempty"`
+	Tolerations []core.Toleration `json:"tolerations"`
 	// +optional
-	NodeSelector map[string]string `json:"nodeSelector,omitempty"`
+	NodeSelector map[string]string `json:"nodeSelector"`
 }
 
 type EnvoyGatewayConfig struct {
@@ -221,7 +221,7 @@ type TesterSpec struct {
 	Resources       core.ResourceRequirements `json:"resources"`
 	SecurityContext *core.SecurityContext     `json:"securityContext,omitempty"`
 	// +optional
-	Pod TesterPodSpec `json:"pod,omitempty"`
+	Pod TesterPodSpec `json:"pod"`
 }
 type TesterPodSpec struct {
 	PodTemplateSpec `json:",inline,omitempty"`

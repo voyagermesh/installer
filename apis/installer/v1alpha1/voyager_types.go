@@ -95,11 +95,11 @@ type VoyagerSpec struct {
 
 type ImageRef struct {
 	// +optional
-	Registry string `json:"registry,omitempty"`
+	Registry string `json:"registry"`
 	// +optional
-	Repository string `json:"repository,omitempty"`
+	Repository string `json:"repository"`
 	// +optional
-	Tag string `json:"tag,omitempty"`
+	Tag string `json:"tag"`
 }
 
 type CleanerRef struct {
@@ -131,9 +131,9 @@ type ServiceAccountSpec struct {
 	//+optional
 	Create bool `json:"create,omitempty"`
 	//+optional
-	Name *string `json:"name,omitempty"`
+	Name *string `json:"name"`
 	//+optional
-	Annotations map[string]string `json:"annotations,omitempty"`
+	Annotations map[string]string `json:"annotations"`
 }
 
 type WebHookSpec struct {

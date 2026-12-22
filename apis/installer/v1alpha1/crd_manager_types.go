@@ -46,39 +46,39 @@ type CrdManager struct {
 // CrdManagerSpec is the schema for Identity Server values file
 type CrdManagerSpec struct {
 	//+optional
-	NameOverride string `json:"nameOverride,omitempty"`
+	NameOverride string `json:"nameOverride"`
 	//+optional
-	FullnameOverride string `json:"fullnameOverride,omitempty"`
+	FullnameOverride string `json:"fullnameOverride"`
 	//+optional
-	RegistryFQDN string `json:"registryFQDN,omitempty"`
+	RegistryFQDN string `json:"registryFQDN"`
 	// +optional
 	Image *ImageRef `json:"image,omitempty"`
 	// +optional
-	ImagePullPolicy string `json:"imagePullPolicy,omitempty"`
+	ImagePullPolicy string `json:"imagePullPolicy"`
 	//+optional
-	ImagePullSecrets []string `json:"imagePullSecrets,omitempty"`
+	ImagePullSecrets []string `json:"imagePullSecrets"`
 	//+optional
-	PodAnnotations map[string]string `json:"podAnnotations,omitempty"`
+	PodAnnotations map[string]string `json:"podAnnotations"`
 	// PodSecurityContext holds pod-level security attributes and common container settings.
 	// Optional: Defaults to empty.  See type description for default values of each field.
 	// +optional
-	PodSecurityContext *core.PodSecurityContext `json:"podSecurityContext,omitempty"`
+	PodSecurityContext *core.PodSecurityContext `json:"podSecurityContext"`
 	//+optional
-	SecurityContext *core.SecurityContext `json:"securityContext,omitempty"`
+	SecurityContext *core.SecurityContext `json:"securityContext"`
 	//+optional
-	Resources core.ResourceRequirements `json:"resources,omitempty"`
+	Resources core.ResourceRequirements `json:"resources"`
 	//+optional
-	NodeSelector map[string]string `json:"nodeSelector,omitempty"`
+	NodeSelector map[string]string `json:"nodeSelector"`
 	// If specified, the pod's tolerations.
 	// +optional
-	Tolerations []core.Toleration `json:"tolerations,omitempty"`
+	Tolerations []core.Toleration `json:"tolerations"`
 	// If specified, the pod's scheduling constraints
 	// +optional
-	Affinity *core.Affinity `json:"affinity,omitempty"`
+	Affinity *core.Affinity `json:"affinity"`
 	// +optional
 	ServiceAccount *ServiceAccountSpec `json:"serviceAccount,omitempty"`
 	// +optional
-	FeatureGates            map[string]bool `json:"featureGates,omitempty"`
+	FeatureGates            map[string]bool `json:"featureGates"`
 	RemoveUnusedCRDs        bool            `json:"removeUnusedCRDs,omitempty"`
 	TTLSecondsAfterFinished int             `json:"ttlSecondsAfterFinished,omitempty"`
 	// +optional
