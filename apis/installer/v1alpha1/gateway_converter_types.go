@@ -53,22 +53,22 @@ type GatewayConverterSpec struct {
 	Server           *Container `json:"server,omitempty"`
 	ImagePullPolicy  *string    `json:"imagePullPolicy,omitempty"`
 	//+optional
-	ImagePullSecrets []string `json:"imagePullSecrets,omitempty"`
+	ImagePullSecrets []string `json:"imagePullSecrets"`
 	//+optional
-	CriticalAddon bool `json:"criticalAddon,omitempty"`
+	CriticalAddon bool `json:"criticalAddon"`
 	//+optional
 	LogLevel int32 `json:"logLevel,omitempty"`
 	//+optional
-	Annotations map[string]string `json:"annotations,omitempty"`
+	Annotations map[string]string `json:"annotations"`
 	//+optional
-	PodAnnotations map[string]string `json:"podAnnotations,omitempty"`
+	PodAnnotations map[string]string `json:"podAnnotations"`
 	//+optional
-	PodLabels map[string]string `json:"podLabels,omitempty"`
+	PodLabels map[string]string `json:"podLabels"`
 	//+optional
 	NodeSelector map[string]string `json:"nodeSelector,omitempty"`
 	// If specified, the pod's tolerations.
 	// +optional
-	Tolerations []core.Toleration `json:"tolerations,omitempty"`
+	Tolerations []core.Toleration `json:"tolerations"`
 	// If specified, the pod's scheduling constraints
 	// +optional
 	Affinity *core.Affinity `json:"affinity,omitempty"`

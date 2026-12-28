@@ -292,6 +292,9 @@ resources:
 - postgresroutes
 - redisroutes
 - oracleroutes
+- databaseaccesspolicies
+- databaseauditpolicies
+- databasemaskingpolicies
 verbs:
 - get
 - list
@@ -311,6 +314,9 @@ resources:
 - postgresroutes/status
 - redisroutes/status
 - oracleroutes/status
+- databaseaccesspolicies/status
+- databaseauditpolicies/status
+- databasemaskingpolicies/status
 verbs:
 - update
 {{- end }}

@@ -38,6 +38,6 @@ $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/crd-
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/gateway-converter:v0.0.1 images/voyagermesh-gateway-converter-v0.0.1.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/gateway:v1.8.2 images/voyagermesh-gateway-v1.8.2.tar
 $CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/haproxy:3.3-alpine images/voyagermesh-haproxy-3.3-alpine.tar
-$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/voyager:v17.5.0 images/voyagermesh-voyager-v17.5.0.tar
+$CMD pull --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/voyager:v17.6.0 images/voyagermesh-voyager-v17.6.0.tar
 
 tar -czvf images.tar.gz images

@@ -32,4 +32,4 @@ $CMD push --allow-nondistributable-artifacts --insecure images/voyagermesh-crd-m
 $CMD push --allow-nondistributable-artifacts --insecure images/voyagermesh-gateway-converter-v0.0.1.tar $IMAGE_REGISTRY/voyagermesh/gateway-converter:v0.0.1
 $CMD push --allow-nondistributable-artifacts --insecure images/voyagermesh-gateway-v1.8.2.tar $IMAGE_REGISTRY/voyagermesh/gateway:v1.8.2
 $CMD push --allow-nondistributable-artifacts --insecure images/voyagermesh-haproxy-3.3-alpine.tar $IMAGE_REGISTRY/voyagermesh/haproxy:3.3-alpine
-$CMD push --allow-nondistributable-artifacts --insecure images/voyagermesh-voyager-v17.5.0.tar $IMAGE_REGISTRY/voyagermesh/voyager:v17.5.0
+$CMD push --allow-nondistributable-artifacts --insecure images/voyagermesh-voyager-v17.6.0.tar $IMAGE_REGISTRY/voyagermesh/voyager:v17.6.0

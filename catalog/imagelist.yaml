@@ -4,4 +4,4 @@
 - ghcr.io/voyagermesh/gateway-converter:v0.0.1
 - ghcr.io/voyagermesh/gateway:v1.8.2
 - ghcr.io/voyagermesh/haproxy:3.3-alpine
-- ghcr.io/voyagermesh/voyager:v17.5.0
+- ghcr.io/voyagermesh/voyager:v17.6.0

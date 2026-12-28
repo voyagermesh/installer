@@ -41,4 +41,4 @@ $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/crd-ma
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/gateway-converter:v0.0.1 $IMAGE_REGISTRY/voyagermesh/gateway-converter:v0.0.1
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/gateway:v1.8.2 $IMAGE_REGISTRY/voyagermesh/gateway:v1.8.2
 $CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/haproxy:3.3-alpine $IMAGE_REGISTRY/voyagermesh/haproxy:3.3-alpine
-$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/voyager:v17.5.0 $IMAGE_REGISTRY/voyagermesh/voyager:v17.5.0
+$CMD cp --allow-nondistributable-artifacts --insecure ghcr.io/voyagermesh/voyager:v17.6.0 $IMAGE_REGISTRY/voyagermesh/voyager:v17.6.0
