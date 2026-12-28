@@ -184,7 +184,7 @@ topologyInjector:
   annotations: {}
 
 gateway-converter:
-   enabled: false
+  enabled: false
 
 crd-manager:
   enabled: true
